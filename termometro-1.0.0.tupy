@@ -1,0 +1,49 @@
+inteiro contador <- 0
+
+enquanto contador <10:
+    
+    inteiro selecionador
+    real temperatura
+    real conversão
+    
+    escrever("Bem-vindo ao termômetro")
+    escrever("Se quiser sair, digite 0")
+    escrever("Se quiser converter celsius para fahrenheit, digite 1")
+    escrever("Se quiser converter fahrenheit para celsius, digite 2")
+    escrever("Se quiser converter fahrenheit para kelvin, digite 3")
+    escrever("Se quiser converter celsius para kelvin, digite 4")
+    
+    ler(selecionador)
+    
+    se selecionador = 0:
+        escrever("Obrigado!")
+        parar
+    
+    senão se selecionador = 1:
+        escrever("Digite a temperatura em celsius")
+        ler (temperatura)
+        conversão <- (temperatura*9/5)+32
+        escrever("A temperatura em fahrenheit é: ", conversão)
+        
+    senão se selecionador = 2:
+        escrever("Digite a temperatura em fahrenheit")
+        ler (temperatura)
+        conversão <- (temperatura-32)*5/9
+        escrever("A temperatura em celsius é: ", conversão)
+    
+    senão se selecionador = 3:
+        escrever("Digite a temperatura em fahrenheit")
+        ler (temperatura)
+        conversão <- (temperatura-32)*5/9+273.15
+        escrever("A temperatura em kelvin é: ", conversão)
+        
+    senão se selecionador = 4: 
+        escrever("Digite a temperatura em celsius")
+        ler (temperatura)
+        conversão <- (temperatura+273.15)
+        escrever("A temperatura em kelvin é: ", conversão)
+        
+    senão se selecionador > 4:
+        escrever("Digite um selecionador válido. ")
+        
+    contador <- contador+1
