@@ -7,13 +7,13 @@ Este documento registra a evolução do pseudocódigo do conversor de temperatur
 
 Resumo das Versões
 
-Versão	Tipo	Resumo das Alterações
-1.0.0	Major	Versão inicial com conversões básicas de temperatura.
-1.1.0	Minor	Adição de mensagens descritivas de sensação térmica após as conversões.
-1.1.1	Patch	Ajuste de escopo de variáveis e validação de opções negativas no menu.
-1.1.2	Patch	Blindagem contra entrada de texto no menu e correção de precisão em Kelvin.
-1.1.3	Patch	Refatoração e simplificação da lógica de seleção do menu.
-Detalhamento por Versão
+| Versão | Tipo | Resumo das Alterações |
+| :--- | :---: | :--- |
+| 1.0.0 | Major | Versão inicial com conversões básicas de temperatura. |
+| 1.1.0 | Minor | Adição de mensagens descritivas de sensação térmica após as conversões. |
+| 1.1.1 | Patch | Ajuste de escopo de variáveis e validação de opções negativas no menu. |
+| 1.1.2 | Patch | Blindagem contra entrada de texto no menu e correção de precisão em Kelvin. |
+| 1.1.3 | Patch | Refatoração e simplificação da lógica de seleção do menu. |
 
 [1.0.0] — Lançamento Inicial (Major) • Menu interativo em laço enquanto limitado a até 10 execuções (contador < 10). • Opção de encerramento antecipado (0). • Quatro operações de conversão térmica:
 
