@@ -3,7 +3,7 @@ Projeto para avaliação com uso de pseudocódigo desenvolvido no Tupy Online.
 
 # Conversor de Temperaturas — Histórico de Versões
 
-Este documento registra a evolução do pseudocódigo do conversor de temperaturas, seguindo o padrão de [Versionamento Semântico].
+Este documento registra a evolução do pseudocódigo do conversor de temperaturas, seguindo o padrão de Versionamento Semântico.
 
 ## Resumo das Versões
 
