@@ -1,0 +1,99 @@
+inteiro contador <- 0
+real temperatura
+real conversão
+cadeia entrada
+
+enquanto contador <10:
+    
+    escrever("Bem-vindo ao termômetro")
+    escrever("Se quiser sair, digite 0")
+    escrever("Se quiser converter celsius para fahrenheit, digite 1")
+    escrever("Se quiser converter fahrenheit para celsius, digite 2")
+    escrever("Se quiser converter fahrenheit para kelvin, digite 3")
+    escrever("Se quiser converter celsius para kelvin, digite 4")
+    
+    ler(entrada)
+    se entrada != "0" e entrada != "1" e entrada != "2" e entrada != "3" e entrada != "4":
+        escrever("Digite uma entrada válida")
+    
+    se entrada = "0":
+        escrever("Obrigado!")
+        parar
+    
+    senão se entrada = "1":
+        escrever("Digite a temperatura em celsius")
+        ler (temperatura)
+        conversão <- (temperatura*9/5)+32
+        escrever("A temperatura em fahrenheit é: ", conversão)
+        
+        se temperatura >=40.0:
+            escrever("Estou no deserto.")
+        senão se temperatura >=30.0:
+            escrever("Estou na praia.")
+        senão se temperatura >=20.0:
+            escrever("Tempo gostoso.")
+        senão se temperatura >=10.0:
+            escrever("No sul faz frio.")
+        senão se temperatura >=0.0:
+            escrever("Quero ver a neve.")
+        senão:
+            escrever("Vou congelar.")
+        
+    senão se entrada = "2":
+        escrever("Digite a temperatura em fahrenheit")
+        ler (temperatura)
+        conversão <- (temperatura-32)*5/9
+        escrever("A temperatura em celsius é: ", conversão)
+        
+        se conversão >= 40.0:
+            escrever("Estou no deserto.")
+        senão se conversão >= 30.0:
+            escrever("Estou na praia.")
+        senão se conversão >= 20.0:
+            escrever("Tempo gostoso.")
+        senão se conversão >= 10.0:
+            escrever("No sul faz frio.")
+        senão se conversão >= 0.0:
+            escrever("Quero ver a neve.")
+        senão:
+            escrever("Vou congelar.")
+    
+    senão se entrada = "3":
+        escrever("Digite a temperatura em fahrenheit")
+        ler (temperatura)
+        conversão <- (temperatura-32)*5/9+273.15
+        escrever("A temperatura em kelvin é: ", conversão)
+        
+        se temperatura >= 104.0:
+            escrever("Estou no deserto.")
+        senão se temperatura >= 86.0:
+            escrever("Estou na praia.")
+        senão se temperatura >= 68.0:
+            escrever("Tempo gostoso.")
+        senão se temperatura >= 50.0:
+            escrever("No sul faz frio.")
+        senão se temperatura >= 32.0:
+            escrever("Quero ver a neve.")
+        senão:
+            escrever("Vou congelar.")
+        
+    senão se entrada = "4": 
+        escrever("Digite a temperatura em celsius")
+        ler (temperatura)
+        conversão <- (temperatura+273.15)
+        escrever("A temperatura em kelvin é: ", conversão)
+        
+        se temperatura >= 40.0:
+            escrever("Estou no deserto.")
+        senão se temperatura >=30.0:
+            escrever("Estou na praia.")
+        senão se temperatura >= 20.0:
+            escrever("Tempo gostoso.")
+        senão se temperatura >= 10.0:
+            escrever("No sul faz frio.")
+        senão se temperatura >= 0.0:
+            escrever("Quero ver a neve.")
+        senão:
+            escrever("Vou congelar.")
+        
+    contador <- contador+1
